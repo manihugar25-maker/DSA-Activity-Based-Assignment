@@ -1,0 +1,176 @@
+# PROGRAM 1: IMPLEMENTATION OF STACK USING ARRAY
+
+## 1. Problem Statement
+
+Write a C program to implement a Stack using an Array and perform the following operations:
+
+1. PUSH – Insert an element into the stack.
+2. POP – Delete the top element from the stack.
+3. DISPLAY – Display all elements present in the stack.
+4. EXIT – Terminate the program.
+
+The program should also check Stack Overflow and Stack Underflow conditions.
+
+## 2. Objective
+
+To implement a stack using an array and understand the LIFO (Last In First Out) principle by performing PUSH, POP and DISPLAY operations.
+
+## 3. Theory
+
+A stack is a linear data structure in which insertion and deletion are performed only at one end called TOP.
+
+Stack follows the LIFO (Last In First Out) principle. This means the element inserted last will be deleted first.
+
+**Stack Overflow:** Occurs when we try to insert an element into a full stack.
+
+**Stack Underflow:** Occurs when we try to delete an element from an empty stack.
+
+## 4. Algorithm
+
+### PUSH Operation
+1. Check whether TOP = MAX - 1.
+2. If true, display Stack Overflow.
+3. Otherwise, read the element.
+4. Increment TOP.
+5. Insert the element at STACK[TOP].
+
+### POP Operation
+1. Check whether TOP = -1.
+2. If true, display Stack Underflow.
+3. Otherwise, display STACK[TOP].
+4. Decrement TOP.
+
+### DISPLAY Operation
+1. Check whether TOP = -1.
+2. If true, display Stack is empty.
+3. Otherwise, display elements from TOP to 0.
+
+## 5. Sample Input
+
+Enter the following values in the online compiler's Input (stdin) box:
+
+```text
+1
+10
+1
+20
+1
+30
+3
+2
+3
+4
+```
+
+**Explanation:**
+- 1 → PUSH
+- 10 → Element to insert
+- 1 → PUSH
+- 20 → Element to insert
+- 1 → PUSH
+- 30 → Element to insert
+- 3 → DISPLAY
+- 2 → POP
+- 3 → DISPLAY
+- 4 → EXIT
+
+## 6. Sample Output
+
+```text
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 1
+Enter value: 10
+Value inserted successfully.
+
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 1
+Enter value: 20
+Value inserted successfully.
+
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 1
+Enter value: 30
+Value inserted successfully.
+
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 3
+Stack elements:
+30
+20
+10
+
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 2
+Deleted value: 30
+
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 3
+Stack elements:
+20
+10
+
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. DISPLAY
+4. EXIT
+Enter your choice: 4
+```
+
+## 7. Test Cases
+
+| Test case | Input operation | Expected result |
+|---|---|---|
+| 1 | PUSH 10 | Value inserted successfully |
+| 2 | PUSH 20 | Value inserted successfully |
+| 3 | DISPLAY | Displays 20, 10 |
+| 4 | POP | Deletes 20 |
+| 5 | POP on empty stack | Stack Underflow! |
+| 6 | PUSH six elements without POP | Stack Overflow! |
+
+Note: The stack capacity is 5 elements.
+
+## 8. Complexity Analysis
+
+| Operation | Time Complexity |
+|---|---|
+| PUSH | O(1) |
+| POP | O(1) |
+| DISPLAY | O(n) |
+
+**Space Complexity:** O(n), where n is the maximum stack capacity.
+
+## 9. Conclusion
+
+Thus, the Stack data structure was successfully implemented using an array in C. PUSH, POP and DISPLAY operations were performed successfully, and the LIFO principle was understood.
+
+## 10. Programming Details
+
+- Programming Language: C
+- Compiler: Dev-C++ / Online C Compiler
+- Maximum Stack Size: 5
+- Source File: stack.c
